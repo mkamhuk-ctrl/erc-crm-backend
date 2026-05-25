@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "name": "erc-crm-backend",
+  "framework": "nextjs",
+  "buildCommand": "next build",
+  "devCommand": "next dev",
+  "installCommand": "npm install",
+  "regions": ["bom1"],
+  "env": {
+    "SHOPIFY_CLIENT_ID": "@shopify_client_id",
+    "SHOPIFY_CLIENT_SECRET": "@shopify_client_secret",
+    "SHOPIFY_STORE_DOMAIN": "@shopify_store_domain",
+    "SHOPIFY_ADMIN_ACCESS_TOKEN": "@shopify_admin_access_token",
+    "SHOPIFY_WEBHOOK_SECRET": "@shopify_webhook_secret",
+    "SHOPIFY_API_VERSION": "2024-04",
+    "SUPABASE_URL": "@supabase_url",
+    "SUPABASE_SERVICE_ROLE_KEY": "@supabase_service_role_key",
+    "API_SECRET_KEY": "@api_secret_key"
+  }
+}
